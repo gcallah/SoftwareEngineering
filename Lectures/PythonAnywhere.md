@@ -11,10 +11,8 @@
 1. Read the error log file if it doesn’t work
 1. Fix problems
 1. Try your server
-
-Not necessary? 1. [Create SSH key](https://help.pythonanywhere.com/pages/ExternalVCS/)
-
-Not necessary? 1. Install public SSH key on GitHub
+1. [Create SSH key](https://help.pythonanywhere.com/pages/ExternalVCS/)
+1. Install public SSH key on GitHub
 
 # Autodeploy through GitHub Actions
 1. Make sure your "Deploy to PythonAnywhere" code in `.github/workflows/main.yml` is **not** commented out!
